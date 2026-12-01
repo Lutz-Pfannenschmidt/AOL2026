@@ -14,7 +14,7 @@ def occurrenceCounts (xs : Array Nat) : Std.HashMap Nat Nat :=
 
 def day1 (nums : Array Nat) : Nat × Nat :=
   let m := occurrenceCounts nums
-  let so := nums.toList.eraseDups |>.toArray |>.mergeSort (fun a b => (m.get! a) > (m.get! b))
+  let so := nums.toList.eraseDups.toArray.mergeSort (fun a b => (m.get! a) > (m.get! b))
   let le := so.size
   (so[0]!*so[1]!*so[2]!,  so[le-1]!*so[le-2]!*so[le-3]!)
 
