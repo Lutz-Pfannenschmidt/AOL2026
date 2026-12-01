@@ -1,6 +1,6 @@
 if __name__ == "__main__":
     with open("01/input.txt") as f:
-        nums = [int(x.strip(" \n")) for x in f.readlines()]
+        nums = [int(x.strip(" \n")) for x in f]
         c = {}
         for n in nums:
             if n in c:
