@@ -48,6 +48,10 @@ def rearrange (prog : List Char) : List Char :=
   prog.mergeSort (fun a b => backwardRank a < backwardRank b)
 
 def day2 (prog : List Char) : Nat × Nat :=
+
+  -- let sum2 := prog.length * 6 - 5
+  -- dbg_trace sum2
+
   (p1 prog, p1 (rearrange prog))
 
 
